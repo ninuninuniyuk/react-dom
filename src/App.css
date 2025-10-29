@@ -1,0 +1,78 @@
+/* Gaya umum pastel */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #FFDDE2, #E5D9F2, #D7E3FC);
+  background-size: cover;
+  color: #4a4a4a;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* Wrapper utama */
+.app-container {
+  width: 100%;
+  max-width: 900px;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #FFB7C3;
+  border-radius: 25px;
+  padding: 15px 25px;
+  display: inline-block;
+  margin-bottom: 30px;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #FFF6F8;
+  text-decoration: underline;
+}
+
+/* Konten */
+.content {
+  background-color: #FFF0F3;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Card style */
+h1, h2 {
+  color: #6A4C93;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Tombol kontak */
+.contact-button {
+  background-color: #CBAACB;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.contact-button:hover {
+  background-color: #B5838D;
+}
